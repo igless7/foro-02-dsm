@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ControlGastos</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="google_sign_in">Acceder con Google</string>
+    <string name="register">¿No tienes cuenta? Regístrate</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="default_web_client_id">480717165084-85cs7peog562iadsb9952nt7ql48tio6.apps.googleusercontent.com</string>
+    <string name="name">Nombre</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="back">Regresar</string>
+
+    <string name="nombre_gasto">Nombre del gasto</string>
+    <string name="monto">Monto</string>
+    <string name="fecha">Fecha</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="descripcion">Descripción</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar gasto</string>
+</resources>
